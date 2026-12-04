@@ -1,6 +1,6 @@
 # Jr — релизы
 
-Актуальный стабильный выпуск: **v0.3.38**.
+Актуальный стабильный выпуск: **v0.3.39**.
 
 [Скачать актуальный релиз](https://github.com/Shikaro/jr-releases/releases/latest) · [Описание каждого выпуска](https://github.com/Shikaro/jr-releases/releases)
 
